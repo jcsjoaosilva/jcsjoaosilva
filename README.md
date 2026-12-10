@@ -12,7 +12,7 @@ Aqui apresento **projetos em que atuei**, com foco em problemas de negócio, rec
 | --- | --- | --- | --- |
 | **ELO — Mensagens Efêmeras** | Produto experimental de comunicação e privacidade | React, TypeScript, WebRTC, Cloudflare Workers, Capacitor; convites QR, contatos e mensagens temporárias | [Apresentação](projetos/ELO.md) · [Protótipo](https://elo-mensagens.elo-turn-credenciais.workers.dev/) |
 | **PricingHub — Ciano** | Precificação e análise de rentabilidade em pagamentos | HTML, CSS, JavaScript; simulações MDR, margens, comparação de cenários, **exportação Excel/PDF** | [Apresentação](projetos/PRICING.md) |
-| **PrincingHub — TSA** | Análise de custos operacionais | HTML, CSS, JavaScript; consolidação de custos e **6 KPIs** | [Apresentação](projetos/PRICING-TSA.md) |
+| **PricingHub — TSA** | Análise de custos operacionais | HTML, CSS, JavaScript; consolidação de custos e **6 KPIs** | [Apresentação](projetos/PRICING-TSA.md) |
 | **EDI-Cielo** | Interpretação de arquivos e indicadores de conciliação | HTML, CSS, JavaScript, SheetJS; **importação EDI**, dashboard e exportação de dados | [Apresentação](projetos/EDI-CIELO.md) |
 | **Checkout-Payzen** | Integração e experimentação da jornada de pagamentos | HTML, CSS, JavaScript, PayZen Krypton; configuração de formulário, troca de token e status de transação | [Apresentação](projetos/CHECKOUT.md) |
 

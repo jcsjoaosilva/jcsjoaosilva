@@ -1,4 +1,4 @@
-# PrincingHub-TSA — Custos operacionais
+# PricingHub-TSA — Custos operacionais
 
 **Categoria:** Análise e consolidação de custos de operações outdoor  
 **Visibilidade do código:** Privado
