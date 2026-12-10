@@ -31,6 +31,6 @@ Apoiar decisões de preço em operações de pagamentos, simulando custos e iden
 Tradução de regras de negócio em funcionalidades, prototipação, análise de cenários e evolução de interface com apoio de ferramentas de IA. A precificação é apresentada como lógica de negócio; **não se afirma que o cálculo seja executado por modelo de IA**.
 
 ## Projeto relacionado
-[PrincingHub-TSA — motor de custos operacionais](PRICING-TSA.md), com consolidação de custos e indicadores.
+[PricingHub-TSA — motor de custos operacionais](PRICING-TSA.md), com consolidação de custos e indicadores.
 
 > Esta é uma apresentação funcional. Fórmulas comerciais detalhadas, condições de clientes, valores e código-fonte permanecem privados.
